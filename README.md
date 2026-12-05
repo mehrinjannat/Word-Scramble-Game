@@ -18,6 +18,28 @@ Word Scramble Game is a simple desktop game developed using Java and Java Swing.
 - Players can retry incorrect answers without losing points.
 - The maximum score is 100.
 
+## Technologies Used
+- Java
+- Java Swing
+- IntelliJ IDEA
+
+## Object-Oriented Programming Concepts
+- Classes and Objects
+- Constructors
+- Encapsulation
+- Methods
+
+## Project Structure
+- `Player.java` – Stores the player's name and score.
+- `WordGame.java` – Handles the game logic, words, and answer checking.
+- `Main.java` – Creates the graphical user interface and controls the game flow.
+
+## How to Run
+1. Download or clone this repository.
+2. Open the project in IntelliJ IDEA.
+3. Make sure all Java files are in the correct package.
+4. Run `Main.java` to start the game.
+
 ---
 
 **Developed as a Java Object-Oriented Programming course project.**
